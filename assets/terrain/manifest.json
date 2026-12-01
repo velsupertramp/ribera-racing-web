@@ -1,67 +1,38 @@
 {
   "ribera": {
-    "stamp": "9fe6b110896c39fe0165fe6009385cd2ee86b6ed70c74fba5ed0e79624e78c7c",
-    "bytes": 4673970,
-    "rawBytes": 19410080,
-    "sha256": "772b929adcd819f9a794716f2a5386412f75664b97346a405fe06de0a19622df",
-    "m": {
-      "bytes": 1757304,
-      "h": "826659e6efa2cadb"
-    },
-    "far": {
-      "h": "9ac792220134997f"
-    }
+    "stamp": "b1d17b76cc567b5f6dfa0a86cc9f7b8ca435200716c77a16b6b2632e8bd14ade",
+    "bytes": 6179794,
+    "rawBytes": 19410072,
+    "sha256": "242fb3ed05bad19be3d44bfa9b41f8399c8f39fad1f28e605e45d9c2e389c93a"
   },
   "bodegas": {
-    "stamp": "9fe6b110896c39fe0165fe6009385cd2ee86b6ed70c74fba5ed0e79624e78c7c",
-    "bytes": 4402012,
-    "rawBytes": 17275928,
-    "sha256": "1d0941fbae7ba02e240f7bcb881bfe6ebfb768c1b27361ff5d5eca1d39a734b6",
-    "m": {
-      "bytes": 1468362,
-      "h": "e0fb07a2f1042dbd"
-    }
+    "stamp": "b1d17b76cc567b5f6dfa0a86cc9f7b8ca435200716c77a16b6b2632e8bd14ade",
+    "bytes": 5815710,
+    "rawBytes": 17275920,
+    "sha256": "9142cd021a33b2e5346c728605ce4e081d0e382b14b700179ff7c08bdfb788f6"
   },
   "ciudad": {
-    "stamp": "9fe6b110896c39fe0165fe6009385cd2ee86b6ed70c74fba5ed0e79624e78c7c",
-    "bytes": 2570032,
-    "rawBytes": 13963864,
-    "sha256": "ad98dfd30fb140f4c2f646f68c281459b03533b8d0d6536b61b72d0d25d6b309",
-    "m": {
-      "bytes": 907223,
-      "h": "f22e824b31a74838"
-    },
-    "far": {
-      "h": "7cad3358d6709321"
-    }
+    "stamp": "b1d17b76cc567b5f6dfa0a86cc9f7b8ca435200716c77a16b6b2632e8bd14ade",
+    "bytes": 3617674,
+    "rawBytes": 13963856,
+    "sha256": "34d41c5a814be574d6015b5e2c9475d80a89084cb0f7add5955920575d3ea43c"
   },
   "duero": {
-    "stamp": "928da9e3a66e810afc7fba7c40bcc230143fdf6b8aec4d8c001f25ff34e496bb",
-    "bytes": 769407,
+    "stamp": "b1d17b76cc567b5f6dfa0a86cc9f7b8ca435200716c77a16b6b2632e8bd14ade",
+    "bytes": 769406,
     "rawBytes": 2119752,
-    "sha256": "1d4e02f9dd4f7dc3459cac732b23ac28bbea95b56d885ec8c81837c03cf6a5f3",
-    "far": {
-      "h": "ebf99223c2427e2e"
-    }
+    "sha256": "65c30d5853942f49d73b180e644030667edc5563c581b1fe2c69713add3ddbc0"
   },
   "aranda1503": {
-    "stamp": "1c2e8a6b51d5850cd15dfcb58d5fa92d55828afcfc0b54f7bbe8b5bec5719f8c",
-    "bytes": 2811733,
-    "rawBytes": 12414824,
-    "sha256": "0b21336b42e4f544283497a1a318492f448b5e4f2e76bb55f90a1c7c790676d5",
-    "m": {
-      "bytes": 982880,
-      "h": "c550406da86a9bf4"
-    }
+    "stamp": "b1d17b76cc567b5f6dfa0a86cc9f7b8ca435200716c77a16b6b2632e8bd14ade",
+    "bytes": 3844384,
+    "rawBytes": 12414816,
+    "sha256": "9a7d684136234c827a0bce06bef9a5325960b240e48fb034d61d7a36823efcbc"
   },
   "navidad": {
-    "stamp": "88558024962c2648a99bd974c230e401bc01432fc99c0100e3b3efac086ebfad",
-    "bytes": 1134066,
-    "rawBytes": 5985752,
-    "sha256": "be09ba6f8f6a9a2585827239aff853fb2eb9752062aba0eba27c4aad71a7a1d6",
-    "m": {
-      "bytes": 417750,
-      "h": "428ff3060a061c3f"
-    }
+    "stamp": "b1d17b76cc567b5f6dfa0a86cc9f7b8ca435200716c77a16b6b2632e8bd14ade",
+    "bytes": 1216911,
+    "rawBytes": 6799992,
+    "sha256": "7edaa697537cf989ba51999d7c50f84377e8126fa6d490d0bd649dd0d781d8a3"
   }
 }
